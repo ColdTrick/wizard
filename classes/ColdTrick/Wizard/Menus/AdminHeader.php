@@ -27,7 +27,9 @@ class AdminHeader {
 		$result[] = \ElggMenuItem::factory([
 			'name' => 'wizard',
 			'text' => elgg_echo('wizard:menu:admin'),
-			'href' => 'admin/administer_utilities/wizard',
+			'href' => elgg_generate_url('admin', [
+				'segments' => 'administer_utilities/wizard',
+			]),
 			'parent_name' => 'administer',
 		]);
 		

@@ -1,6 +1,10 @@
 Version history
 ===============
 
+12.0.3 (2026-12-03):
+
+- several small chores/fixes
+
 12.0.2 (2026-11-12):
 
 - several small chores/fixes
